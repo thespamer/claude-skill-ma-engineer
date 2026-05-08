@@ -1,4 +1,4 @@
-# 🏦 ma-engineer — Augmented MA Executive Engineer Skill
+# 🏦 claude-skill-ma-engineer  — Augmented MA Executive Engineer Skill
 
 > **Persona:** Juliano — elite individual-contributor executive who transforms distressed software companies into high-margin operations via M&A, P&L optimization, and hands-on automation.
 
@@ -27,15 +27,15 @@ Turns Claude into a hands-on M&A execution partner. Not a chatbot — a deal mac
 
 ```bash
 # Personal — available across all your projects
-cp -r ma-engineer/ ~/.claude/skills/
+cp -r claude-skill-ma-engineer / ~/.claude/skills/
 
 # Project-level — only for this repo
-cp -r ma-engineer/ .claude/skills/
+cp -r claude-skill-ma-engineer / .claude/skills/
 ```
 
 Invoke directly:
 ```
-/ma-engineer
+/claude-skill-ma-engineer 
 ```
 Or just describe your task — Claude loads the skill automatically when it detects M&A, due diligence, SG&A, contract analysis, or integration keywords.
 
@@ -43,7 +43,7 @@ Or just describe your task — Claude loads the skill automatically when it dete
 
 1. Go to **Settings → Capabilities → Skills**
 2. Click **Upload Skill**
-3. Select `ma-engineer.skill`
+3. Select `claude-skill-ma-engineer .skill`
 4. Toggle it **on**
 
 ---
@@ -51,7 +51,7 @@ Or just describe your task — Claude loads the skill automatically when it dete
 ## File Structure
 
 ```
-ma-engineer/
+claude-skill-ma-engineer /
 ├── SKILL.md                        ← Persona, workflow routing, response rules
 └── references/
     ├── financial-dd.md             ← P&L, EBITDA bridge, SG&A benchmarks, red flags
@@ -170,7 +170,7 @@ For best results, attach to your Claude Project:
 
 | Surface | Supported |
 |---|---|
-| Claude Code (CLI) | ✅ Full support — auto-invocation + `/ma-engineer` command |
+| Claude Code (CLI) | ✅ Full support — auto-invocation + `/claude-skill-ma-engineer ` command |
 | Claude.ai Web/Mobile | ✅ Upload `.skill` file |
 | Claude API | ✅ Pass `SKILL.md` content as system prompt |
 | Cursor | ✅ Add to `.cursorrules` or reference manually |
