@@ -1,4 +1,4 @@
-# 🏦 ma-engineer — Augmented VP of Operations Skill
+# 🏦 ma-engineer — Augmented MA Executive Engineer Skill
 
 > **Persona:** Juliano — elite individual-contributor executive who transforms distressed software companies into high-margin operations via M&A, P&L optimization, and hands-on automation.
 
